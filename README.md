@@ -62,6 +62,3 @@ const apiKey = '';
 và thêm key của API vừa tạo trên OpenWeatherMap.
 
 ## Khởi tạo một server trên php và chạy chương trình!
-
-## Tài liệu chi tiết:
-- [Tài liệu](https://docs.google.com/document/d/1EDG0fy51tEs0Ha0enqQsoXQCe-oMzs1yQK0GfE9oocU/edit?hl=vi&tab=t.0)
